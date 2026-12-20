@@ -11,20 +11,24 @@ And put the key in your .env file change the name of .env-production to just .en
 
 Next step Install node modules using the following command
 
-´´
+```bash
+
 npm i
 
-´´
+```
 
 After installing the dependecies run the app locally by using 
 
-´´
+```bash
+
 node --env-file=.env index.js
 
-´´
+```
+
 or
 
-´´
+```bash
+
 nodemon --env-file=.env index.js
 
-´´
+```
