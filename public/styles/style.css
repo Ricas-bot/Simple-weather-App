@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    text-align: center;
+    font-weight: normal;
+    color: #FFFFFF;
+    background-image: url(../imgs/sky-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    width: 100vw;
+    backdrop-filter: blur(8px);
+}
+
+main {
+    height: 96%;
+    width: 100%;
+    background-color: #00000051;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    padding: 15px;
+    border-radius: 15px;
+    backdrop-filter: blur(8px);
+    min-width: 300px;
+    max-width: 450px;
+}
+
+h1{
+    display: none;
+}
+
+.location {
+    font-size: 3em;
+    font-weight: 100;
+}
+.temp {
+    font-size: 10em;
+    font-weight: lighter;
+}
+
+.feelsLike, .description, span{
+    font-weight: 500;
+    font-size: 1.2em;
+}
+
+footer {
+    background-color: #00000051;
+    padding: 10px;
+}

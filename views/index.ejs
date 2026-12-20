@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplicação de tempo</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <h1>Tempo local</h1>
+    <% if(content){ %>
+        <main>
+            <div class="card">
+                <h3 class="location"><%=  content.name  %></h3>
+                <h2 class="temp"><%=  Math.round(content.main.temp)  %>°</h2>
+                <% if(Math.round(content.main.feels_like) !== Math.round(content.main.temp)){ %>
+                    <h4 class="feelsLike">Com sensação de: <%=  Math.round(content.main.feels_like)  %>°</h4>
+                <% } %>
+                <h4 class="description"><%=  content.weather[0].description.charAt(0).toUpperCase()
+  + content.weather[0].description.slice(1) %></h4>
+                <p class="minNmax"><span><strong>Max</strong> <%=  Math.round(content.main.temp_max)  %>°</span> <span><strong>Min</strong> <%=  Math.round(content.main.temp_min)  %>°</span></p>
+            </div>
+        </main>
+
+    <% } %>
+    <footer>Developed by Kelsio</footer>
+</body>
+</html>
